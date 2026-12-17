@@ -1,0 +1,19 @@
+# Documents
+*.pdf
+*.doc
+*.docx
+
+# Private keys and credentials
+*.pem
+*.key
+
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
